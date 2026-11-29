@@ -17,7 +17,7 @@ London · [a.r.krishnan@smd26.qmul.ac.uk](mailto:a.r.krishnan@smd26.qmul.ac.uk) 
 
 ## Now building
 
-A low-cost retinal camera built around a phone, so I can test whether retinal risk models stay calibrated on cheap handheld images. So far I've tested it on a model eye. The code isn't public yet.
+A low-cost retinal camera built around a phone, so I can test whether retinal risk models stay calibrated on cheap handheld images. It's for a model eye only and hasn't taken its first picture yet. The code isn't public yet.
 
 I want to work with researchers on clinical prediction, calibration and ECG AI. Email me at the address above.
 
