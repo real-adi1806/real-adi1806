@@ -4,7 +4,7 @@ First-year medical student at Barts and The London. I test whether medical AI st
 
 On a public retinal benchmark, a model held its AUC of 0.89 in a differently mixed group and still predicted 39% more risk than the patients had. AUC scores ranking, so it can't show that error. My code measures the gap and corrects the part a single number can fix.
 
-London · ORCID [0009-0009-5657-8227](https://orcid.org/0009-0009-5657-8227)
+London · [a.r.krishnan@smd26.qmul.ac.uk](mailto:a.r.krishnan@smd26.qmul.ac.uk) · ORCID [0009-0009-5657-8227](https://orcid.org/0009-0009-5657-8227)
 
 ## Work
 
@@ -19,6 +19,6 @@ London · ORCID [0009-0009-5657-8227](https://orcid.org/0009-0009-5657-8227)
 
 A low-cost retinal camera built around a phone, so I can test whether retinal risk models stay calibrated on cheap handheld images. So far I've tested it on a model eye. The code isn't public yet.
 
-I want to work with researchers on clinical prediction, calibration and ECG AI.
+I want to work with researchers on clinical prediction, calibration and ECG AI. Email me at the address above.
 
 <sub>Research code. None of it is a medical device or meant for clinical use.</sub>
