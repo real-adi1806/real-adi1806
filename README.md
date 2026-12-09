@@ -19,7 +19,7 @@ London · [a.r.krishnan@smd26.qmul.ac.uk](mailto:a.r.krishnan@smd26.qmul.ac.uk) 
 
 ## Now building
 
-A low-cost retinal camera built around a phone, so I can test whether retinal risk models stay calibrated on cheap handheld images. It has photographed the retina of a model eye so far, with no human testing yet. The code isn't public yet.
+A low-cost retinal camera built around a phone, so I can test whether retinal risk models stay calibrated on cheap handheld images. It has photographed the retina of a model eye so far, with no human testing yet. Print files, wiring and the phone app: [retina-rig](https://github.com/real-adi1806/retina-rig).
 
 I want to work with researchers on clinical prediction, calibration and ECG AI. Email me at the address above.
 
